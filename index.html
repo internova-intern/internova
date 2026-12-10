@@ -57,10 +57,66 @@
         <div class="eyebrow">EXPLORE & GROW</div>
         <div class="section-heading">
             <h2>Opportunity for you</h2>
-            <a href="#" class="btn"> Share an Opportunities + </a>
+            <a href="share.html" class="btn">
+    Share an Opportunity +
+</a>
+<div id="shareOpportunityForm" class="share-form" style="display: none;">
+
+    <h2>Share an Opportunity</h2>
+    <p>Share opportunities with the INTERNOVA community.</p>
+
+    <form id="opportunityForm">
+
+        <label>College Email ID</label>
+        <input type="email" id="collegeEmail"
+               placeholder="Enter your college email" required>
+
+        <label>Opportunity Category</label>
+        <select id="category" required>
+            <option value="">Select Category</option>
+            <option>Internship</option>
+            <option>Job</option>
+            <option>Webinar</option>
+            <option>Hackathon</option>
+            <option>Course</option>
+            <option>Certification</option>
+        </select>
+
+        <label>Opportunity Title</label>
+        <input type="text" id="title" placeholder="Enter title" required>
+
+        <label>Company / Organization</label>
+        <input type="text" id="company" placeholder="Enter organization name" required>
+
+        <label>Mode</label>
+        <select id="mode" required>
+            <option value="">Select Mode</option>
+            <option>Online</option>
+            <option>Offline</option>
+            <option>Hybrid</option>
+        </select>
+
+        <label>Last Date / Event Date</label>
+        <input type="date" id="deadline" required>
+
+        <label>Eligibility</label>
+        <input type="text" id="eligibility" placeholder="Enter eligibility" required>
+
+        <label>Description</label>
+        <textarea id="description" placeholder="Enter details" required></textarea>
+
+        <label>Application / Registration Link</label>
+        <input type="url" id="link" placeholder="https://example.com" required>
+
+        <button type="submit">Submit Opportunity</button>
+
+    </form>
+</div>
         </div>
         <p class="list">Find your next learning or career milestone.</p>
+        
     </section>
+
     <div class="search">
         <div class="search-box" <span>🔎</span><input id="searchInput" type="search"
                 placeholder="Search roles, skills, companies...."></div>
@@ -85,13 +141,6 @@
             <option>Advanced</option>
         </select>
 
-    </div>
-    <div class="chips" id="categoryChips">
-        <button class="chip active" data-category="All">All opportunities</button>
-        <button class="chip" data-category="Internship">Internships</button>
-        <button class="chip" data-category="Job">Jobs</button>
-        <button class="chip" data-category="Course">Courses</button>
-        <button class="chip" data-category="Certification">Certifications</button>
     </div>
 
     <section class="content-view hidden" id="postView">
@@ -238,18 +287,6 @@
             <a href="#opportunities" class="card-link">Explore Jobs →</a>
         </div>
         <div class="info-card">
-            <div class="card-icon">🎤</div>
-            <h3>Webinars</h3>
-            <p>Learn from industry experts, explore emerging technologies and gain valuable insights through interactive sessions.</p>
-            <ul>
-                <li>Technology & Innovation Webinars</li>
-                <li>Web Development Webinars</li>
-                <li>Data Science & AI Webinars</li>
-                <li>Career Guidance Webinars</li>
-            </ul>
-            <a href="#opportunities" class="card-link">Explore Webinars →</a>
-        </div>
-        <div class="info-card">
             <div class="card-icon">🎓</div>
             <h3>Courses & Certifications</h3>
             <p>Enhance your skills and knowledge with online courses and certifications from reputable platforms.</p>
@@ -261,8 +298,23 @@
             </ul>
             <a href="#opportunities" class="card-link">Explore Courses →</a>
         </div>
+
+<div class="info-card">
+    <div class="card-icon">💻</div>
+    <h3>Freelancing & Projects</h3>
+    <p>Gain practical experience, work on real-world projects and explore freelance opportunities to build your professional portfolio.</p>
+    <ul>
+        <li>Web Development Projects</li>
+        <li>Python & Java Projects</li>
+        <li>UI/UX Design Projects</li>
+        <li>Freelance Opportunities</li>
+    </ul>
+    <a href="#opportunities" class="card-link">Explore Projects →</a>
+</div>
+
     </div>
 </section>
+
     <footer class="footer"><span class="footer-brand">✦ internova.</span><span>Discover opportunities. Build skills.
             Shape your future.</span><span>© 2026 Internova</span></footer>
     </section>
@@ -277,6 +329,7 @@
     </div>
     <div class="toast" id="toast" role="status"></div>
     <script src="app.js"></script>
+
     
 </body>
 

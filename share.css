@@ -1,0 +1,142 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f1ff;
+    color: #29233a;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Main Container */
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px 45px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(91, 57, 145, 0.10);
+}
+
+/* Back Button */
+.back {
+    display: inline-block;
+    text-decoration: none;
+    color: #7952b3;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.back:hover {
+    color: #4f2b87;
+    transform: translateX(-4px);
+}
+
+/* Heading */
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h1 {
+    font-size: 32px;
+    color: #38245c;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #777084;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Form */
+#shareForm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #382c4d;
+}
+
+/* Input Fields */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ded6ed;
+    border-radius: 9px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #ffffff;
+    color: #333;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #895bc4;
+    box-shadow: 0 0 0 3px rgba(137, 91, 196, 0.12);
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Submit Button */
+#shareForm button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #8053b8, #603b96);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 8px;
+}
+
+#shareForm button:hover {
+    background: linear-gradient(135deg, #603b96, #482777);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(96, 59, 150, 0.2);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 25px 20px;
+    }
+
+    .heading h1 {
+        font-size: 25px;
+    }
+}

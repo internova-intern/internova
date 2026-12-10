@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Share Opportunities | Internova</title>
+
+    <link rel="stylesheet" href="share.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <a href="index.html" class="back">← Back to Home</a>
+
+        <div class="heading">
+            <h1>Share an Opportunity</h1>
+            <p>Help students discover new opportunities and grow their careers.</p>
+        </div>
+
+        <form id="shareForm">
+
+            <div class="form-group">
+                <label for="type">Opportunity Type</label>
+
+                <select id="type" required>
+                    <option value="">Select Opportunity Type</option>
+                    <option value="Internship">Internship</option>
+                    <option value="Job">Job</option>
+                    <option value="Hackathon">Hackathon</option>
+                    <option value="Webinar">Webinar</option>
+                    <option value="Symposium">Symposium</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="title">Opportunity Title</label>
+
+                <input type="text" id="title"
+                    placeholder="Enter opportunity title" required>
+            </div>
+
+            <div class="form-group">
+                <label for="organization">Organization Name</label>
+
+                <input type="text" id="organization"
+                    placeholder="Enter organization name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label>
+
+                <textarea id="description"
+                    placeholder="Enter opportunity description"
+                    required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="eligibility">Eligibility</label>
+
+                <input type="text" id="eligibility"
+                    placeholder="Enter eligibility details">
+            </div>
+
+            <div class="form-group">
+                <label for="date">Last Date</label>
+
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="link">Application / Registration Link</label>
+
+                <input type="url" id="link"
+                    placeholder="https://example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">College Email ID</label>
+
+                <input type="email" id="email"
+                    placeholder="Enter your college email ID" required>
+            </div>
+
+            <button type="submit">Submit Opportunity</button>
+
+        </form>
+
+    </div>
+
+    <script>
+
+        document.getElementById("shareForm")
+            .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const email = document.getElementById("email").value;
+
+            // Replace with your actual college email domain
+            const collegeDomain = "@jerusalemengg.ac.in";
+
+            if (!email.toLowerCase().endsWith(collegeDomain)) {
+                alert("Please enter your valid college email ID.");
+                return;
+            }
+
+            alert("Opportunity submitted successfully!");
+
+            this.reset();
+
+        });
+
+    </script>
+
+</body>
+</html>
